@@ -14,11 +14,11 @@ Welcome to the studenthub wiki!
 <a href="#4-diagrams"> 4. Diagrams</a></p>
 
 ## Team Members
-* Steven R
-* Erick C
-* Nina L
-* Leng X
-* Stanley W
+* Steven R.
+* Erick C.
+* Nina L.
+* Leng X.
+* Stanley W.
 
 ## 1. Introduction
 
