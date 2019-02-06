@@ -19,3 +19,15 @@ Welcome to the studenthub wiki!
 * Nina L
 * Leng X
 * Stanley W
+
+## 1. Introduction
+
+This wiki will first cover an in-depth description of the project's scope. Then, a list of specific requirements the project needs will be explained in detail. Finally, the priorities of each of these requirements will be assigned in order to ensure the project is completed successfully. This will provide a more solid idea of the expected flow of the development and testing phases.
+
+### 1.1 Purpose  
+StudentHub is a platform that allows users to form communities, collaborate, tutor, and socialize with each other. 
+
+### 1.2 Scope
+StudentHub is a website that allows users to connect to other users. The main features will be to provide a general feed that has posts from varies other sub-feeds, for example: Fresno State feed, school feed, school events, on-campus events, advice feeds, professor/class review feeds, etc. Registered users will be allowed to post and view the feeds. Users will also be able to choose if they want to be in a study group and/or create a group, be a tutor and/or find a tutor depending on their needs. 
+
+### 1.3 Definitions, Acronyms, and Abbreviations
