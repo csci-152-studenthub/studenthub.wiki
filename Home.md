@@ -37,7 +37,7 @@ StudentHub is a website that allows users to connect to other users. The main fe
 
 ## 2. Description
 
-###2.1 User
+### 2.1 User
 This website will have only one type of user. The user will interact through their web browser or mobile web browser. The client will be responsible for all functionality given to the user, including creating/logging into an account, searching through study groups, tutors and post. Users will be able to change profile settings.
 
 ## 3. Requirements
