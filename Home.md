@@ -1,5 +1,4 @@
 Welcome to the studenthub wiki!
-Welcome to the studenthub wiki!
 
 # Table of Content
 
