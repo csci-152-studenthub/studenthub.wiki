@@ -11,7 +11,9 @@ Welcome to the studenthub wiki!
 &nbsp;&nbsp; <a href="#31-ui-requirements"> 3.1 UI Requirements</a><br>
 &nbsp;&nbsp; <a href="#32-functional-requirements"> 3.2 Functional Requirements</a><br>
 &nbsp;&nbsp; <a href="#33-non-functional-requirements"> 3.3 Non-Functional Requirements</a><br>
-<a href="#4-diagrams"> 4. Diagrams</a></p>
+<a href="#4-Visualization"> 4. Visualizations</a><br>
+&nbsp;&nbsp; <a href="#41-usecase"> 4.1 Use Case Diagram</a><br>
+&nbsp;&nbsp; <a href="#42-classDiagram"> 4.2 Class Diagram</a><br>
 
 ## Team Members
 * Steven R.
