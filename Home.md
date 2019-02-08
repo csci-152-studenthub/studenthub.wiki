@@ -48,10 +48,17 @@ StudentHub is a website that allows users to connect to other users. The main fe
 ![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Class%20Diagram/ClassDiagram_152.png)
 ### 4.3 Wireframes
 ![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Wireframes/HomePage.JPG)
+--- ---
 ![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Wireframes/PostPage.JPG)
+--- ---
 ![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Wireframes/Prototype%20152-1.png)
+--- ---
 ![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Wireframes/Prototype%20152-2.png)
+--- ---
 ![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Wireframes/Prototype%20152-3.png)
+--- ---
 ![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Wireframes/Student%20Hug%20Log%20In%20page-1.png)
+--- ---
 ![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Wireframes/ThemePage.JPG)
+--- ---
 ![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Wireframes/UploadPage.JPG)
