@@ -1,21 +1,20 @@
-Welcome to the studenthub wiki!
+#### Welcome to the studenthub wiki!
 
-# Table of Content
+# Table of Contents
 
-<p><a href="#1-introduction"> 1. Introduction</a><br>
-&nbsp;&nbsp; <a href="#purpose">1.1 Purpose</a><br>
-&nbsp;&nbsp; <a href="#scope">1.2 Scope</a><br>
-&nbsp;&nbsp; <a href="#overview">1.3 Overview</a><br>
-<a href="#2-description"> 2. Description</a><br>
-&nbsp;&nbsp; <a href="#21User">2.1 User</a><br>
-<a href="#3-requirements"> 3. Requirements</a><br>
-&nbsp;&nbsp; <a href="#31-ui-requirements"> 3.1 UI Requirements</a><br>
-&nbsp;&nbsp; <a href="#32-functional-requirements"> 3.2 Functional Requirements</a><br>
-&nbsp;&nbsp; <a href="#33-non-functional-requirements"> 3.3 Non-Functional Requirements</a><br>
-<a href="#4-Visualization"> 4. Visualizations</a><br>
-&nbsp;&nbsp; <a href="#41-usecase"> 4.1 Use Case Diagram</a><br>
-&nbsp;&nbsp; <a href="#42-classDiagram"> 4.2 Class Diagram</a><br>
-
+1. [Introduction](#1-introduction)  
+	1.1 [Purpose](#11-purpose)  
+  	1.2 [Scope](#12-scope)  
+	1.3 [Overview](#13-overview)
+2. [Description](#2-description)
+3. [Requirements](#3-requirements)    
+	3.1 [UI Requirements](#31-ui-requirements)  
+	3.2 [Functional Requirements](#32-functional-requirements)  
+	3.3 [Non-Functional Requirements](#33-non-functional-requirements)
+4. [Visualizations](#4-visualizations)  
+	4.1 [Use Case Diagram](#41-use-case-diagram)  
+	4.2 [Class Diagram](#42-class-diagram)  
+        4.3 [Wireframes](#43-wireframes)
 ## Team Members
 * Steven R.
 * Erick C.
@@ -34,22 +33,25 @@ StudentHub is a platform that allows users to form communities, collaborate, tut
 StudentHub is a website that allows users to connect to other users. The main features will be to provide a general feed that has posts from varies other sub-feeds, for example: Fresno State feed, school feed, school events, on-campus events, advice feeds, professor/class review feeds, etc. Registered users will be allowed to post and view the feeds. Users will also be able to choose if they want to be in a study group and/or create a group, be a tutor and/or find a tutor depending on their needs. 
 
 ### 1.3 Overview
-The rest of this wiki is organized as follows. The Description
+
 ## 2. Description
 
-### 2.1 User
-This website will have only one type of user. The user will interact through their web browser or mobile web browser. The client will be responsible for all functionality given to the user, including creating/logging into an account, searching through study groups, tutors and post. Users will be able to change profile settings.
-
 ## 3. Requirements
-
 ### 3.1 UI Requirements
-
 ### 3.2 Functional Requirements
-
 ### 3.3 Non-Functional Requirements
 
-## 4. Visualization
-
+## 4. Visualizations
 ### 4.1 Use Case Diagram
-
+![diagram](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Usecase/Use_Case_Diagram152.png)
 ### 4.2 Class Diagram
+![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Class%20Diagram/ClassDiagram_152.png)
+### 4.3 Wireframes
+![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Wireframes/HomePage.JPG)
+![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Wireframes/PostPage.JPG)
+![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Wireframes/Prototype%20152-1.png)
+![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Wireframes/Prototype%20152-2.png)
+![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Wireframes/Prototype%20152-3.png)
+![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Wireframes/Student%20Hug%20Log%20In%20page-1.png)
+![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Wireframes/ThemePage.JPG)
+![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Wireframes/UploadPage.JPG)
