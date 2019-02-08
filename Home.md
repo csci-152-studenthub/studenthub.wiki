@@ -7,6 +7,7 @@ Welcome to the studenthub wiki!
 &nbsp;&nbsp; <a href="#scope">1.2 Scope</a><br>
 &nbsp;&nbsp; <a href="#overview">1.3 Overview</a><br>
 <a href="#2-description"> 2. Description</a><br>
+&nbsp;&nbsp; <a href="#21User">2.1 User</a><br>
 <a href="#3-requirements"> 3. Requirements</a><br>
 &nbsp;&nbsp; <a href="#31-ui-requirements"> 3.1 UI Requirements</a><br>
 &nbsp;&nbsp; <a href="#32-functional-requirements"> 3.2 Functional Requirements</a><br>
@@ -35,6 +36,9 @@ StudentHub is a website that allows users to connect to other users. The main fe
 ### 1.3 Overview
 
 ## 2. Description
+
+###2.1 User
+This website will have only one type of user. The user will interact through their web browser or mobile web browser. The client will be responsible for all functionality given to the user, including creating/logging into an account, searching through study groups, tutors and post. Users will be able to change profile settings.
 
 ## 3. Requirements
 
