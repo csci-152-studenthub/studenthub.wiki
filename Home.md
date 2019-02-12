@@ -33,7 +33,11 @@ StudentHub is a platform that allows users to form communities, collaborate, tut
 StudentHub is a website that allows users to connect to other users. The main features will be to provide a general feed that has posts from varies other sub-feeds, for example: Fresno State feed, school feed, school events, on-campus events, advice feeds, professor/class review feeds, etc. Registered users will be allowed to post and view the feeds. Users will also be able to choose if they want to be in a study group and/or create a group, be a tutor and/or find a tutor depending on their needs. 
 
 ### 1.3 Overview
+The rest of this wiki include the description of this platform, website requirements,and various development visualizations. The description section is about different types of components that would need implementing into the final product and that product’s user base.
 
+The requirements section will be the essential elements which needs to be implemented before the product can be considered ready for release. UI requirements, functional requirements and non-functional requirements will be discussed.
+
+The visualizations will illustrate any diagrams used for development that were not mentioned in the previous sections.Such diagrams will include use case diagrams, class diagrams and wireframes.
 ## 2. Description
 
 ## 3. Requirements
