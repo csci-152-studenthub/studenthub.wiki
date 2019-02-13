@@ -40,7 +40,9 @@ The requirements section will be the essential elements which needs to be implem
 
 The visualizations will illustrate any diagrams used for development that were not mentioned in the previous sections.Such diagrams will include use case diagrams, class diagrams and wireframes.
 ## 2. Description
-### 2.1 Tools
+### 2.1 Components  
+![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/StudentHub%20Architecture.png)  
+### 2.2 Tools
 * Github
 * React
 * Nodejs
@@ -50,9 +52,7 @@ The visualizations will illustrate any diagrams used for development that were n
 
 ## 3. Requirements
 ### 3.1 UI Requirements
-**_3.1.1 UI Requirements 1.1_**  
-
-
+_**_3.1.1 UI Requirements 1.1_**_  
 **ID: UIR1**    
 TITLE: Main Window  
 DESC: Given that the user has entered the website, a window will be displayed.  
@@ -60,9 +60,7 @@ RAT:In order for the user to see a UI.
 DEP: None.  
 
 
-**3.1.2 UI Requirements 1.2**  
-
-
+_**3.1.2 UI Requirements 1.2**_  
 **ID: UIR2**    
 TITLE: Login Page  
 DESC: Given that the main window has opened, the first page displayed by the window should allow the user to sign in with email and password, go to another page to create a new account, or recover email and password. 
@@ -70,9 +68,7 @@ RAT:In order for the user to log in or go sign up for a new account on a new pag
 DEP: URI1, UIR3   
 
 
-**3.1.3 UI Requirements 1.3**  
-
-
+_**3.1.3 UI Requirements 1.3**_  
 **ID: UIR3**    
 TITLE:  Sign Up Page
 DESC: Given that the user selected to create a new account from the login page, they should be able to enter a username, email, and password to create a new account.
@@ -80,9 +76,7 @@ RAT:In order for the user to see a UI.
 DEP: UIR1, UIR2  
 
 
-**3.1.4 UI Requirements 1.4**  
-
-
+_**3.1.4 UI Requirements 1.4**_  
 **ID: UIR4**    
 TITLE: Dashboard/Home Page  
 DESC: Given that the user has signed in, the sign in page should redirect the user to the dashboard page that contains the core functionality of the website and buttons to go to the tutor page, collaboration page, or the profile page.  
@@ -90,9 +84,7 @@ RAT:In order for the UI to house the core functionality of the app.
 DEP: UIR2  
 
 
-**3.1.5 UI Requirements 1.5**  
-
-
+_**3.1.5 UI Requirements 1.5**_  
 **ID: UIR5**  
 TITLE: Tutor Page  
 DESC: Given that the user selected the tutor button on the dashboard/home page, the page will display information about tutors or if the user is a tutor or needs a tutor.  
@@ -100,9 +92,7 @@ RAT:In order for the user to see tutoring information.
 DEP: UIR4 
 
 
-**3.1.6 UI Requirements 1.6**  
-
-
+_**3.1.6 UI Requirements 1.6**_  
 **ID: UIR6**
 TITLE: Collaboration Page  
 DESC: Given that the user has selected the collaboration button on the dashboard/home page, the page will display information on what groups the user follow, what group the user participate in, and functionalities that allows the user to make the group private or public.    
@@ -110,9 +100,7 @@ RAT:In order for the user to see information on the groups they're in.
 DEP: UIR4
 
 
-**3.1.6 UI Requirements 1.6**  
-
-
+_**3.1.7 UI Requirements 1.7**_  
 **ID: UIR6**  
 TITLE: Profile Page  
 DESC: Given that the user has selected the profile button on the dashboard/home page, the page will display:
