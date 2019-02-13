@@ -6,7 +6,8 @@
 	1.1 [Purpose](#11-purpose)  
   	1.2 [Scope](#12-scope)  
 	1.3 [Overview](#13-overview)
-2. [Description](#2-description)
+2. [Description](#2-description)  
+        2.1 [Tools](#21-tools)
 3. [Requirements](#3-requirements)    
 	3.1 [UI Requirements](#31-ui-requirements)  
 	3.2 [Functional Requirements](#32-functional-requirements)  
@@ -39,6 +40,12 @@ The requirements section will be the essential elements which needs to be implem
 
 The visualizations will illustrate any diagrams used for development that were not mentioned in the previous sections.Such diagrams will include use case diagrams, class diagrams and wireframes.
 ## 2. Description
+### 2.1 Tools
+* Github
+* React
+* Amazon Web Services
+* Ant Design
+
 
 ## 3. Requirements
 ### 3.1 UI Requirements
