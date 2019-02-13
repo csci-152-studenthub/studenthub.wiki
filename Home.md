@@ -40,10 +40,35 @@ The requirements section will be the essential elements which needs to be implem
 
 The visualizations will illustrate any diagrams used for development that were not mentioned in the previous sections.Such diagrams will include use case diagrams, class diagrams and wireframes.
 ## 2. Description
-### 2.1 Components  
+### 2.1 Product Components  
+
+There are two main parts of the website; the front-end, made with React and AntDesign, and the back-end, made up of AWS services such as API Gateway, Cognito, DynamoDB, Lambda, and S3. Their interactions are shown below.
+
 ![](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/StudentHub%20Architecture.png)  
+
+#### 2.1.1 Front-End
+The front-end is composed of **React** and a UI library **AntDesign**.
+
+#### 2.1.2 Back-End
+The back-end is completely made up of **AWS** services making this a **server-less** implementation.
+
+- #### AWS API Gateway
+	This will be used to create REST API endpoints for the front-end to call. 
+    
+- #### AWS Cognito
+	Cognito will handle all user authentication and account management for the application. It adds user sign-up, sign-in and access control to our website which we can then manage on the AWS Console.
+
+- #### AWS DynamoDB
+	DynamoDB will be used as the database for the app to store different data such as post information (post creator, time of creation, title, body,...).
+    
+- #### AWS Lambda
+	Lambda will be used to insert or remove data from the database (DynamoDB). It can also be used to start other services such as sending emails/text, uploading and downloading media.
+    
+- #### AWS S3
+	S3 will be used to store all media files such as images, videos, text files, pdfs, etc. It will also be used to host the website.
+
 ### 2.2 Tools
-* Github
+* Discord
 * React
 * Nodejs
 * Amazon Web Services
