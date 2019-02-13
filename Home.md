@@ -78,7 +78,7 @@ The back-end is completely made up of **AWS** services making this a **server-le
 
 ## 3. Requirements
 ### 3.1 UI Requirements
-_**_3.1.1 UI Requirements 1.1_**_  
+_**3.1.1 UI Requirements 1.1**_  
 **ID: UIR1**    
 TITLE: Main Window  
 DESC: Given that the user has entered the website, a window will be displayed.  
@@ -112,15 +112,19 @@ DEP: UIR2
 
 _**3.1.5 UI Requirements 1.5**_  
 **ID: UIR5**  
-TITLE: Tutor Page  
-DESC: Given that the user selected the tutor button on the dashboard/home page, the page will display information about tutors or if the user is a tutor or needs a tutor.  
+TITLE: Learning Resource Page Button  
+DESC: Given that the user selected the learning resource button on the dashboard/home page, the page will display information about:
+* tutors
+* view other tutors
+* resources for subjects/topics
+  
 RAT:In order for the user to see tutoring information.  
 DEP: UIR4 
 
 
 _**3.1.6 UI Requirements 1.6**_  
 **ID: UIR6**
-TITLE: Collaboration Page  
+TITLE: Collaboration Page Button  
 DESC: Given that the user has selected the collaboration button on the dashboard/home page, the page will display information on what groups the user follow, what group the user participate in, and functionalities that allows the user to make the group private or public.    
 RAT:In order for the user to see information on the groups they're in.  
 DEP: UIR4
@@ -128,7 +132,7 @@ DEP: UIR4
 
 _**3.1.7 UI Requirements 1.7**_  
 **ID: UIR6**  
-TITLE: Profile Page  
+TITLE: Profile Page Button  
 DESC: Given that the user has selected the profile button on the dashboard/home page, the page will display:
 * the user profile
 * profile avatar 
@@ -140,6 +144,76 @@ RAT:In order for the user to change/see their profile page.
 DEP: UIR4
 
 ### 3.2 Functional Requirements
+_**3.2.1 Functional Requirements 1.1**_  
+**ID: FR1**  
+TITLE: User Registration  
+DESC: A user should be able to register through the web application. The user must provide a username, student email, and password  
+RAT:In order for the user to register 
+DEP: None
+
+
+_**3.2.2 Functional Requirements 1.2**_  
+**ID: FR2**  
+TITLE: Verify Account  
+DESC: A user should be able to verify their account using the email they signed up with   
+RAT: In order for the user to verify their account
+DEP: FR1   
+
+_**3.2.3 Functional Requirements 1.3**_  
+**ID: FR3**  
+TITLE: User Login  
+DESC: Given that a user has registered, then the user should be able to log into the application. The log-in information will be stored via Amazon Web Services and in the future the users should logged in automatically.  
+RAT: In order for the user to log in  
+DEP: FR1, FR2  
+
+_**3.2.4 Functional Requirements 1.4**_  
+**ID: FR4**  
+TITLE: Dashboard/Home page
+DESC: Given that a user has logged in, then the first page that is shown is a dashboard. From this page users should be able to see:
+* a general feed
+* select the tutor button
+* select the collaboration button
+* select the profile button
+* search for posts.   
+  
+RAT: In order for the user to view the core functionality of the website   
+DEP: FR1, FR2  
+
+_**3.2.5 Functional Requirements 1.5**_  
+**ID: FR5**  
+TITLE: General Feed  
+DESC: Given that the user is on the home page, the user will be able to see a feed of posts from other users. These post can contain any information from other sub-feeds. The user will also be able to create a post to contribute to the feed. 
+RAT: In order for the user to view feeds from all other sub-feeds or post to the general feed
+DEP: FR4 
+
+_**3.2.6 Functional Requirements 1.6**_  
+**ID: FR6**  
+TITLE: Sub-feeds  
+DESC: Given that the user is in a specific sub-feed they can post to the feed about a specific topic  
+RAT: In order for the user to view/post to the sub-feed they are in  
+DEP: FR5 
+
+_**3.2.7 Functional Requirements 1.7**_  
+**ID: FR7**  
+TITLE: Learing Resource Page  
+DESC: Given that the user has navigated to the learning resource page, the user will be able to manage their tutoring information or view resources that other users have posted  
+RAT: In order for the user to share resources with other users    
+DEP: FR5 
+
+_**3.2.8 Functional Requirements 1.8**_  
+**ID: FR8**  
+TITLE: Collaboration Page  
+DESC: Given that the user has navigated to the collaboration page, the user will be able to manage the groups they're present in or create their own group with other users.  
+RAT: In order for the user to manage their groups    
+DEP: FR5
+
+_**3.2.9 Functional Requirements 1.9**_  
+**ID: FR9**  
+TITLE: Profile Page  
+DESC: Given that the user has navigated to the profile page, the user will be able to manage their account information.  
+RAT: In order for the user to manage their profile page  
+DEP: FR5
+
 ### 3.3 Non-Functional Requirements
 
 ## 4. Visualizations
