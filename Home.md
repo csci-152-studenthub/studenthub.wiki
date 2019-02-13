@@ -43,6 +43,7 @@ The visualizations will illustrate any diagrams used for development that were n
 ### 2.1 Tools
 * Github
 * React
+* Nodejs
 * Amazon Web Services
 * Ant Design
 
