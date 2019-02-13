@@ -55,7 +55,7 @@ The visualizations will illustrate any diagrams used for development that were n
 
 **ID: UIR1**    
 TITLE: Main Window  
-DESC: Given that the user has entered the website.  
+DESC: Given that the user has entered the website, a window will be displayed.  
 RAT:In order for the user to see a UI.  
 DEP: None.  
 
