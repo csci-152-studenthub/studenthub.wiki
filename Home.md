@@ -215,7 +215,29 @@ RAT: In order for the user to manage their profile page
 DEP: FR5
 
 ### 3.3 Non-Functional Requirements
+_**3.3.1 Non-Functional Requirements 1.1**_  
+**ID: NFR1**  
+TITLE: Frame  
+DESC: User will able to use the option menu to choose the theme  
+RAT:In order to find their need easily  
 
+_**3.3.2 Non-Functional Requirements 1.2**_  
+**ID: NFR2**  
+TITLE: Type of file  
+DESC:  
+RAT: In order for the user to upload different types of flies 
+
+_**3.3.3 Non-Functional Requirements 1.3**_  
+**ID: NFR3**  
+TITLE: Reply comment and Delete comment  
+DESC:  User will be able to reply the post and delete the post after they do the action  
+RAT: In order for the user to interact with each other  
+
+_**3.3.4 Non-Functional Requirements 1.4**_  
+**ID: NFR4**  
+TITLE: Maintainability  
+DESC: The code can refer the variable  
+RAT: In order to edit the platform easily
 ## 4. Visualizations
 ### 4.1 Use Case Diagram
 ![diagram](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Usecase/Use_Case_Diagram152.png)
