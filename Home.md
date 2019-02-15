@@ -224,7 +224,7 @@ RAT:In order to ensure the platform is available
 _**3.3.2 Non-Functional Requirements 1.2**_  
 **ID: NFR2**  
 TITLE: Sliding the drawer menu  
-DESC: User will be able to use the sliding drawer menu with ease. User will also be able to close the drawer with ease 
+DESC: User will be able to use the sliding drawer menu with ease. User will also be able to close the drawer with ease  
 RAT: In order for the user to see gain access to the different pages.
 
 _**3.3.3 Non-Functional Requirements 1.3**_  
@@ -236,19 +236,19 @@ RAT: In order for the user to clean their feed with ease.
 _**3.3.4 Non-Functional Requirements 1.4**_  
 **ID: NFR4**  
 TITLE: Maintainability  
-DESC: Code should be written in a clear manner and well order in files to be edited with ease. Variables should easily be editable through react to allow quick updating and editing.
+DESC: Code should be written in a clear manner and well order in files to be edited with ease. Variables should easily be editable through react to allow quick updating and editing. 
 RAT: In order to edit the platform easily 
 
 _**3.3.5 Non-Functional Requirements 1.5**_  
 **ID: NFR5**  
 TITLE: Global Variable  
-DESC: Have variable like current user, feed info, and time be global to allow the ease of calling the variable when needed.
+DESC: Have variable like current user, feed info, and time be global to allow the ease of calling the variable when needed. 
 RAT: In order for the function to call the different variable with ease.
 
 _**3.3.6 Non-Functional Requirements 1.6**_  
 **ID: NFR6**  
 TITLE: Go to different page  
-DESC: When using the search and dashboard page user are allow to click on the theme to go to the pages. 
+DESC: When using the search and dashboard page user are allow to click on the theme to go to the pages.  
 RAT: In order for the user to go to different pages which they selected 
 
 ## 4. Visualizations
