@@ -89,16 +89,16 @@ DEP: None.
 _**3.1.2 UI Requirements 1.2**_  
 **ID: UIR2**    
 TITLE: Login Page  
-DESC: Given that the main window has opened, the first page displayed by the window should allow the user to sign in with email and password, go to another page to create a new account, or recover email and password. 
-RAT:In order for the user to log in or go sign up for a new account on a new page.  
+DESC: Given that the main window has opened, the first page displayed by the window should allow the user to sign in with email and password, go to another page to create a new account, or recover email and password.  
+RAT:In order for the user to log in or go sign up for a new account on a new page.    
 DEP: URI1, UIR3   
 
 
 _**3.1.3 UI Requirements 1.3**_  
 **ID: UIR3**    
 TITLE:  Sign Up Page
-DESC: Given that the user selected to create a new account from the login page, they should be able to enter a username, email, and password to create a new account.
-RAT:In order for the user to see a UI.  
+DESC: Given that the user selected to create a new account from the login page, they should be able to enter a username, email, and password to create a new account.  
+RAT:In order for the user to see a UI.    
 DEP: UIR1, UIR2  
 
 
@@ -148,15 +148,14 @@ _**3.2.1 Functional Requirements 1.1**_
 **ID: FR1**  
 TITLE: User Registration  
 DESC: A user should be able to register through the web application. The user must provide a username, student email, and password  
-RAT:In order for the user to register 
+RAT:In order for the user to register   
 DEP: None
-
 
 _**3.2.2 Functional Requirements 1.2**_  
 **ID: FR2**  
 TITLE: Verify Account  
 DESC: A user should be able to verify their account using the email they signed up with   
-RAT: In order for the user to verify their account
+RAT: In order for the user to verify their account.  
 DEP: FR1   
 
 _**3.2.3 Functional Requirements 1.3**_  
@@ -168,7 +167,7 @@ DEP: FR1, FR2
 
 _**3.2.4 Functional Requirements 1.4**_  
 **ID: FR4**  
-TITLE: Dashboard/Home page
+TITLE: Dashboard/Home page   
 DESC: Given that a user has logged in, then the first page that is shown is a dashboard. From this page users should be able to see:
 * a general feed
 * select the tutor button
@@ -181,9 +180,9 @@ DEP: FR1, FR2
 
 _**3.2.5 Functional Requirements 1.5**_  
 **ID: FR5**  
-TITLE: General Feed  
-DESC: Given that the user is on the home page, the user will be able to see a feed of posts from other users. These post can contain any information from other sub-feeds. The user will also be able to create a post to contribute to the feed. 
-RAT: In order for the user to view feeds from all other sub-feeds or post to the general feed
+TITLE: General Feed   
+DESC: Given that the user is on the home page, the user will be able to see a feed of posts from other users. These post can contain any information from other sub-feeds. The user will also be able to create a post to contribute to the feed.  
+RAT: In order for the user to view feeds from all other sub-feeds or post to the general feed.   
 DEP: FR4 
 
 _**3.2.6 Functional Requirements 1.6**_  
@@ -229,8 +228,8 @@ RAT: In order for the user to see gain access to the different pages.
 
 _**3.3.3 Non-Functional Requirements 1.3**_  
 **ID: NFR3**  
-TITLE: Delete feed 
-DESC:  While on the Feed page, user are allow to delete their feed. The delete button will need the action to delete the feed with ease and fully erase the feed from the database. 
+TITLE: Delete feed   
+DESC:  While on the Feed page, user are allow to delete their feed. The delete button will need the action to delete the feed with ease and fully erase the feed from the database.   
 RAT: In order for the user to clean their feed with ease. 
 
 _**3.3.4 Non-Functional Requirements 1.4**_  
