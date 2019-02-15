@@ -223,13 +223,13 @@ RAT:In order to ensure the platform is available
 
 _**3.3.2 Non-Functional Requirements 1.2**_  
 **ID: NFR2**  
-TITLE: Sliding the drawer menu 
+TITLE: Sliding the drawer menu  
 DESC: User will be able to use the sliding drawer menu with ease. User will also be able to close the drawer with ease 
 RAT: In order for the user to see gain access to the different pages.
 
 _**3.3.3 Non-Functional Requirements 1.3**_  
 **ID: NFR3**  
-TITLE: Delete feed
+TITLE: Delete feed 
 DESC:  While on the Feed page, user are allow to delete their feed. The delete button will need the action to delete the feed with ease and fully erase the feed from the database. 
 RAT: In order for the user to clean their feed with ease. 
 
@@ -247,7 +247,7 @@ RAT: In order for the function to call the different variable with ease.
 
 _**3.3.6 Non-Functional Requirements 1.6**_  
 **ID: NFR6**  
-TITLE: Go to different page 
+TITLE: Go to different page  
 DESC: When using the search and dashboard page user are allow to click on the theme to go to the pages. 
 RAT: In order for the user to go to different pages which they selected 
 
