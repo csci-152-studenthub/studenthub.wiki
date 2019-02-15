@@ -25,21 +25,20 @@
 * Stanley W.
 
 ## 1. Introduction
-
-This wiki will first cover an in-depth description of the project's scope. Then, a list of specific requirements the project needs will be explained in detail. Finally, the priorities of each of these requirements will be assigned in order to ensure the project is completed successfully. This will provide a more solid idea of the expected flow of the development and testing phases.
+This wiki will first cover an in-depth description of the project's scope. Secondly, it will explain, in detail, a list of specific requirements the project needs. Lastly, the priorities of each of these requirements will be assigned in order. This is to ensure the project is completed successfully. It will provide a solid idea of the expected flow for the development and testing phases.
 
 ### 1.1 Purpose  
 StudentHub is a platform that allows users to form communities, collaborate, tutor, and socialize with each other. 
 
 ### 1.2 Scope
-StudentHub is a website that allows users to connect to other users. The main features will be to provide a general feed that has posts from varies other sub-feeds, for example: Fresno State feed, school feed, school events, on-campus events, advice feeds, professor/class review feeds, etc. Registered users will be allowed to post and view the feeds. Users will also be able to choose if they want to be in a study group and/or create a group, be a tutor and/or find a tutor depending on their needs. 
+StudentHub is a website that allows users to connect to other users. The main features will be to provide a general feed that has posts from other various sub-feeds. For example: Fresno State feed, school feed, school events, on-campus events, advice feeds, professor/class review feeds, and more. Registered users will be allowed to post and view the feeds. They will also be able to choose which study groups they want to be in and/or create a group, be a tutor and/or find a tutor depending on their needs.
 
 ### 1.3 Overview
-The rest of this wiki include the description of this platform, website requirements,and various development visualizations. The description section is about different types of components that would need implementing into the final product and that product’s user base.
+The rest of this wiki will include the description of this platform, website requirements, and various development visualizations. The description section discusses different types of components that the final product would need to be implemented.
 
-The requirements section will be the essential elements which needs to be implemented before the product can be considered ready for release. UI requirements, functional requirements and non-functional requirements will be discussed.
+The requirements section will contain the essential elements that needs to be implemented before the product can be considered ready for release. UI requirements, functional requirements, and non-functional requirements will also be discussed.
 
-The visualizations will illustrate any diagrams used for development that were not mentioned in the previous sections.Such diagrams will include use case diagrams, class diagrams and wireframes.
+The visualizations will contain all diagrams used for development that were not mentioned in the previous sections. The diagrams will include use case diagrams, class diagrams, and wireframes.
 ## 2. Description
 ### 2.1 Product Components  
 
