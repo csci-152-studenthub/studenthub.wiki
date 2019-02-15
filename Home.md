@@ -236,13 +236,13 @@ RAT: In order for the user to clean their feed with ease.
 _**3.3.4 Non-Functional Requirements 1.4**_  
 **ID: NFR4**  
 TITLE: Maintainability  
-DESC: Code should be written in a clear manner and well order in files to be edited with ease. Variables should easily be editable through react to allow quick updating and editing. 
+DESC: Code should be written in a clear manner and well order in files to be edited with ease. Variables should easily be editable through react to allow quick updating and editing.  
 RAT: In order to edit the platform easily 
 
 _**3.3.5 Non-Functional Requirements 1.5**_  
 **ID: NFR5**  
 TITLE: Global Variable  
-DESC: Have variable like current user, feed info, and time be global to allow the ease of calling the variable when needed. 
+DESC: Have variable like current user, feed info, and time be global to allow the ease of calling the variable when needed.  
 RAT: In order for the function to call the different variable with ease.
 
 _**3.3.6 Non-Functional Requirements 1.6**_  
