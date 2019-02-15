@@ -236,8 +236,9 @@ RAT: In order for the user to interact with each other
 _**3.3.4 Non-Functional Requirements 1.4**_  
 **ID: NFR4**  
 TITLE: Maintainability  
-DESC: The code can refer the variable  
-RAT: In order to edit the platform easily
+DESC: Code should be written in a clear manner and well order in files to be edited with ease. Variables should easily be editable through react to allow quick updating and editing.
+RAT: In order to edit the platform easily 
+
 ## 4. Visualizations
 ### 4.1 Use Case Diagram
 ![diagram](https://github.com/csci-152-studenthub/studenthub/blob/master/Visualizations/Usecase/Use_Case_Diagram152.png)
