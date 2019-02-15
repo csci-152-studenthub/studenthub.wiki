@@ -217,27 +217,39 @@ DEP: FR5
 ### 3.3 Non-Functional Requirements
 _**3.3.1 Non-Functional Requirements 1.1**_  
 **ID: NFR1**  
-TITLE: Frame  
-DESC: User will able to use the option menu to choose the theme  
-RAT:In order to find their need easily  
+TITLE: Operating System  
+DESC: The javascript,css file should properly run on computers that use the Windows 10 operating system.  
+RAT:In order to ensure the platform is available
 
 _**3.3.2 Non-Functional Requirements 1.2**_  
 **ID: NFR2**  
-TITLE: Type of file  
-DESC:  
-RAT: In order for the user to upload different types of flies 
+TITLE: Sliding the drawer menu 
+DESC: User will be able to use the sliding drawer menu with ease. User will also be able to close the drawer with ease 
+RAT: In order for the user to see gain access to the different pages.
 
 _**3.3.3 Non-Functional Requirements 1.3**_  
 **ID: NFR3**  
-TITLE: Reply comment and Delete comment  
-DESC:  User will be able to reply the post and delete the post after they do the action  
-RAT: In order for the user to interact with each other  
+TITLE: Delete feed
+DESC:  While on the Feed page, user are allow to delete their feed. The delete button will need the action to delete the feed with ease and fully erase the feed from the database. 
+RAT: In order for the user to clean their feed with ease. 
 
 _**3.3.4 Non-Functional Requirements 1.4**_  
 **ID: NFR4**  
 TITLE: Maintainability  
 DESC: Code should be written in a clear manner and well order in files to be edited with ease. Variables should easily be editable through react to allow quick updating and editing.
 RAT: In order to edit the platform easily 
+
+_**3.3.5 Non-Functional Requirements 1.5**_  
+**ID: NFR5**  
+TITLE: Global Variable  
+DESC: Have variable like current user, feed info, and time be global to allow the ease of calling the variable when needed.
+RAT: In order for the function to call the different variable with ease.
+
+_**3.3.6 Non-Functional Requirements 1.6**_  
+**ID: NFR6**  
+TITLE: Go to different page 
+DESC: When using the search and dashboard page user are allow to click on the theme to go to the pages. 
+RAT: In order for the user to go to different pages which they selected 
 
 ## 4. Visualizations
 ### 4.1 Use Case Diagram
