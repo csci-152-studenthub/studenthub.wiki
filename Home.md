@@ -214,7 +214,7 @@ DEP: FR5
 
 _**3.2.10 Functional Requirements 1.10**_  
 **ID: FR10**  
-TITLE: Profile Page  
+TITLE: Tool-Tip  
 DESC: Display a text box with description of the object that the mouse is hovering over.  
 RAT: To help or assist user with unfamiliarity of the object(words, image, etc)   
 DEP: FR5  
